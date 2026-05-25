@@ -1,0 +1,74 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <main class="wrap">
+      <header class="hero">
+        <div class="brand">
+          <h1 id="t">AngelaCodes</h1>
+          <p class="sub">Deploy-ready landing page • plain HTML/CSS/JS</p>
+        </div>
+
+        <div class="ctaRow">
+          <a class="btn" href="#features">Get started</a>
+          <a
+            class="btn btnGhost"
+            href="https://example.com"
+            target="_blank"
+            rel="noreferrer"
+            >Live demo</a
+          >
+        </div>
+      </header>
+
+      <section class="heroMedia" aria-label="showcase">
+        <div class="mediaCard">
+          <div class="viewport">
+            <img
+              class="img cover"
+              src="car.jpg"
+              alt="preview"
+              loading="lazy"
+            />
+          </div>
+          <div class="mediaMeta">
+            <h2>Fast. Clean. Static-host friendly.</h2>
+            <p>
+              Everything you need is in the project folder:
+              <code>vid1.html</code>, <code>style.css</code>,
+              <code>script.js</code>, and the images.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="features" class="features" aria-label="features">
+        <article class="feature">
+          <h3>Simple layout</h3>
+          <p>Responsive grid + hero section for a quick landing page demo.</p>
+        </article>
+        <article class="feature">
+          <h3>Deploy-ready</h3>
+          <p>Works on any static host (GitHub Pages, Netlify, Vercel).</p>
+        </article>
+        <article class="feature">
+          <h3>Light animation</h3>
+          <p>Only animates the title so it stays smooth and simple.</p>
+        </article>
+      </section>
+
+      <footer class="footer">
+        <div class="bubble">
+          © <span id="year"></span> AngelaCodes • Built for deployment
+        </div>
+      </footer>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
